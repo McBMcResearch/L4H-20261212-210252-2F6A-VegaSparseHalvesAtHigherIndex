@@ -9,5 +9,35 @@
   "harness_revision": "cf9d775bf15aa5f62dc9b0f89fcf0de95401c122",
   "repository": "lean4human/L4H-20261212-210252-2F6A-VegaSparseHalvesAtHigherIndex",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "reading": {
+        "en": {
+          "statement": "Vega blow-ups of index at least three and minimum degree greater than a third of the order have a sparse half.",
+          "title": "Sparse halves in Vega blow-ups of index at least three",
+          "value": "The high-index bound discharges all four deletion variants simultaneously."
+        },
+        "zh": {
+          "statement": "最小度大于顶点数三分之一的三阶及以上 Vega 吹胀图有稀疏半集。",
+          "title": "三阶及以上 Vega 吹胀图的稀疏半集",
+          "value": "使三阶及以上 Vega 吹胀图的稀疏半集成为可独立核验的 Lean 命题。"
+        }
+      },
+      "source": {
+        "authors": [
+          "César Bispo",
+          "Walner Mendonça",
+          "Guilherme Oliveira Mota"
+        ],
+        "locator": "Section 5, page 9, Lemma 5.1",
+        "path": "README.md",
+        "prior_credit": "César Bispo Walner Mendonça Guilherme Oliveira Mota give the stated result or question.",
+        "revision": "93b699caa62b7da12c7c7b1f8ef806aaab8213f2",
+        "sha256": "24af72658c7d4c0dc7dda9e7ef9fb36b09ed8700e88b3696528a7e139e340c90"
+      },
+      "state": "preparing",
+      "target_digest": "c2e7f3b3a4e96029c41f50532a00fc931c5f1d2e8d71813f66cab72fc7431c6c"
+    }
+  }
 }
