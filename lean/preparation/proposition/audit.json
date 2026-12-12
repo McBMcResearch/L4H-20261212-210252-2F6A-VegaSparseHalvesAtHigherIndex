@@ -1,0 +1,25 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "At index three the border lower bound is twice the center sum. The inequality stays valid at larger indices.",
+      "clause": "source-claim",
+      "conclusion": "The resulting half has the ordinary size and edge conditions. The target does not require a specific construction.",
+      "definitions": "The minimum degree and sparse-half definitions coincide with the main Vega theorem.",
+      "dependencies": "The proof combines three lower bounds with the upper bound, then uses the ordered red completion.",
+      "hypotheses": "At least three is required in addition to the general Vega index bound and the strict degree inequality.",
+      "nonvacuity": "The target allows deletion of red zero, deletion of y, both or neither.",
+      "quantifiers": "The lemma quantifies all indices at least three and all variants and blow-up maps.",
+      "scope_and_credit": "The separate index-two arguments are outside the range of Lemma five point one.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "324b68b3695aa85c2ef7f979949fd5d71801c5404b10da3a7ff101e7fddd76eb",
+  "repository": "lean4human/L4H-20261212-210252-2F6A-VegaSparseHalvesAtHigherIndex",
+  "reviewer_operation": "site-review-ufdW4foOo_ky2fkMXgCp_7qDCxvCfKDotDj5mCM4TlY",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The fixed edition location, frozen manuscript and exact Lean target were independently compared. Both byte digests and the actual clause strings match. The resulting half has the ordinary size and edge conditions. The target does not require a specific construction. The separate index-two arguments are outside the range of Lemma five point one. The source location is Section 5, page 9, Lemma 5.1. At least three is required in addition to the general Vega index bound and the strict degree inequality.",
+  "source_digest": "24af72658c7d4c0dc7dda9e7ef9fb36b09ed8700e88b3696528a7e139e340c90",
+  "target_id": "proposition"
+}
