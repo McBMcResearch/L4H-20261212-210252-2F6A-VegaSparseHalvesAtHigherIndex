@@ -1487,7 +1487,7 @@ lemma andrasfai_sparse_ge4 {n i : ℕ} (hi : 2 ≤ i) {G : SimpleGraph (Fin n)} 
 
 -- ============================================================================
 -- Part 3: Vega 11-class partition, degree counts, Propositions 4.4 & 4.5,
--- and main theorem wishpool_solution (Lemma 5.1)
+-- and main result (Lemma 5.1)
 -- ============================================================================
 
 lemma complete_border_aux {n : ℕ} {G : SimpleGraph (Fin n)} [DecidableRel G.Adj]
